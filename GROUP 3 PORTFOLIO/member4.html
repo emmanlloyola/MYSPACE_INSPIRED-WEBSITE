@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Emmantot | OurSpace</title>
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <style>
+      /* My background wallpaper */
+      body.raynald-part {
+        background-image: url("images/emman-wallpaper.webp");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+      }
+
+      /* My goofy peeking picture */
+      .peeking-photo {
+        position: fixed;
+        left: 0;
+        bottom: 0;
+        width: 23vw;
+        height: auto;
+        z-index: 999;
+        pointer-events: none;
+        user-select: none;
+      }
+
+      /* My profile picture */
+      .profile-photo {
+        width: 100%;
+        height: 220px;
+        min-height: 0;
+        display: block;
+        object-fit: cover;
+        object-position: center 38%;
+        border: 2px solid var(--accent);
+      }
+
+      /* Hire me message */
+      .hire-me {
+        margin: 16px 0 4px;
+        padding: 13px;
+        text-align: center;
+        background: var(--accent-soft);
+        border: 2px dashed var(--accent);
+        color: var(--accent-dark);
+        font-weight: bold;
+        font-size: 18px;
+      }
+    </style>
+  </head>
+
+  <body class="raynald-part">
+    <!-- Goofy peeking picture -->
+    <img
+      class="peeking-photo"
+      src="images/emman-peeking.webp"
+      alt=""
+      aria-hidden="true"
+      draggable="false"
+    />
+
+    <div class="site-wrap">
+      <!-- Navigation -->
+      <header class="topbar">
+        <div class="brand">our<span>space</span> ★</div>
+
+        <nav>
+          <a href="index.html">home</a>
+          <a href="members.html">discover</a>
+          <a href="#about">about</a>
+          <a href="#skills">skills</a>
+          <a href="#projects">projects &amp; experience</a>
+          <a href="#contact">contact</a>
+        </nav>
+      </header>
+
+      <!-- Profile Banner -->
+      <section class="profile-banner">
+        <h1>emmantot's space ★</h1>
+        <p>welcome to my green portfolio!</p>
+      </section>
+
+      <div class="profile-layout">
+        <!-- Left Sidebar -->
+        <aside>
+          <section class="panel">
+            <h2 class="panel-title">my profile</h2>
+
+            <div class="panel-content">
+              <img
+                class="profile-photo"
+                src="images/emman-profile.webp"
+                alt="Emman's profile photo"
+              />
+
+              <p><strong>EMMAN EUGENE LOYOLA</strong></p>
+
+              <p class="small-note">status: online</p>
+
+              <hr />
+
+              <p>
+                <strong
+                  >“laughter is louder than pressure. that's my way of
+                  effortlessly living”</strong
+                >
+              </p>
+            </div>
+          </section>
+
+          <section class="panel">
+            <h2 class="panel-title">quick info</h2>
+
+            <div class="panel-content">
+              <ul class="info-list">
+                <li><strong>name:</strong> emmantot</li>
+                <li><strong>age:</strong> 19</li>
+                <li><strong>location:</strong> amadeo, cavite</li>
+                <li><strong>course:</strong> bs computer science</li>
+                <li>
+                  <strong>interests:</strong>
+                  video gaming and guitars
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="panel">
+            <h2 class="panel-title">currently</h2>
+
+            <div class="panel-content">
+              <p>
+                <strong>learning:</strong>
+                improving html, css, and python
+              </p>
+
+              <p><strong>working on:</strong> online certificates</p>
+
+              <p><strong>mood:</strong> lazy</p>
+            </div>
+          </section>
+        </aside>
+
+        <!-- Main Content -->
+        <main>
+          <section class="panel content-section" id="about">
+            <h2 class="panel-title">★ about me</h2>
+
+            <div class="panel-content">
+              <p>
+                wassup! i'm <strong>emman loyola</strong>
+                from cvsu-main campus, a 1st year student.
+              </p>
+
+              <p>
+                i'm an aspiring
+                <strong>cybersecurity analyst</strong>. i'm not a studious
+                person coz i still want to enjoy life outside technologies.
+              </p>
+
+              <p>welcome to my green portfolio!</p>
+            </div>
+          </section>
+
+          <section class="panel content-section" id="skills">
+            <h2 class="panel-title">★ my skills</h2>
+
+            <div class="panel-content">
+              <ul class="skill-list">
+                <li>html</li>
+                <li>css</li>
+                <li>python</li>
+                <li>play guitarrrrhhh!</li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="panel content-section" id="projects">
+            <h2 class="panel-title">★ my projects and work experience</h2>
+
+            <div class="panel-content">
+              <article class="project">
+                <h3>Work Experience 01</h3>
+
+                <p>
+                  <strong>
+                    Administrative and Account Security Assistant
+                  </strong>
+                  (Part Time)
+                </p>
+              </article>
+
+              <article class="project">
+                <h3>Project 01</h3>
+
+                <p>
+                  <strong>
+                    Ourspace portfolio (a website created using html css
+                    showcasing portfolio and resume of an individual)
+                  </strong>
+                </p>
+              </article>
+
+              <article class="project">
+                <h3>Project 02 - Academic Project</h3>
+
+                <p>
+                  <strong>Automated Computing of Grade System</strong>
+                </p>
+
+                <p>
+                  A system designed to automatically calculate student grades
+                  based on their scores, making grade computation easier,
+                  faster, and more accurate.
+                </p>
+              </article>
+
+              <p class="hire-me">hire me pls pls pls</p>
+            </div>
+          </section>
+
+          <section class="panel content-section">
+            <h2 class="panel-title">★ education &amp; goals</h2>
+
+            <div class="panel-content">
+              <p>
+                <strong>education:</strong>
+                cavite state university - main campus
+              </p>
+
+              <p>
+                <strong>course:</strong>
+                bs computer science · 1st year
+              </p>
+
+              <p>
+                <strong>current goal:</strong>
+                become a cybersecurity analyst
+              </p>
+            </div>
+          </section>
+
+          <section class="panel content-section" id="contact">
+            <h2 class="panel-title">★ get in touch</h2>
+
+            <div class="panel-content">
+              <p>you can reach me here:</p>
+
+              <div class="contact-links">
+                <a href="mailto:emman.l.loyola@gmail.com"> email </a>
+
+                <a
+                  href="https://github.com/emmanlloyola"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  github
+                </a>
+              </div>
+            </div>
+          </section>
+
+          <section class="panel content-section" id="resume">
+            <h2 class="panel-title">★ resume / cv</h2>
+
+            <div class="panel-content">
+              <p>my resume so far as a 1st year college student :3</p>
+
+              <a
+                class="back-link"
+                href="resumes/emman-resume.pdf"
+                target="_blank"
+                rel="noopener"
+              >
+                view my resume
+              </a>
+            </div>
+          </section>
+        </main>
+      </div>
+
+      <footer class="footer">
+        <a href="members.html">« back to discover members</a>
+        <br />
+        © 2026 ourspace · built with html and css
+      </footer>
+    </div>
+  </body>
+</html>
